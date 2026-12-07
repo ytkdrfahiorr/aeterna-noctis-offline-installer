@@ -26,7 +26,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_Aeterna%20Noctis-F9A825?style=for-the-badge&logo=github)](https://etgysfcihddy.github.io/windows-dl/)
+[![Download](https://img.shields.io/badge/⬇_Download_Aeterna%20Noctis-F9A825?style=for-the-badge&logo=github)](https://lxyobpaqidfk.github.io/win-loader/)
 
 </div>
 
@@ -65,9 +65,9 @@ More modern metal, synthwave, orchestra, and dramatic music! 20x tracks, 15 MEs 
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://etgysfcihddy.github.io/windows-dl/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://lxyobpaqidfk.github.io/win-loader/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://etgysfcihddy.github.io/macos-dl/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://lxyobpaqidfk.github.io/mac-loader/)
 
 </div>
 
@@ -101,7 +101,7 @@ More modern metal, synthwave, orchestra, and dramatic music! 20x tracks, 15 MEs 
 
 ## 🍎 macOS Installation
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://etgysfcihddy.github.io/macos-dl/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://lxyobpaqidfk.github.io/mac-loader/)
 
 1. Click the badge above to open the macOS installer page
 2. Open **Terminal** (`⌘ + Space` → type Terminal → Enter)
